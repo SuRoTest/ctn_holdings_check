@@ -1,0 +1,8 @@
+services:
+  - type: background
+    name: ctn-tracker
+    env: python
+    plan: free
+    buildCommand: ""
+    startCommand: "python ctn_tracker.py"
+    schedule: "0 14 * * *"  # daily at 2PM UTC
