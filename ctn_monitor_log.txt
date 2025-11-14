@@ -1,0 +1,82 @@
+[2025-11-13] Daily CTN Holdings Case Check ó 2025-11-13
+
+VeritaGlobal:
+Error checking VeritaGlobal: HTTPSConnectionPool(host='www.veritaglobal.net', port=443): Max retries exceeded with url: /ctnholdings/docket (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)')))
+
+Inforuptcy:
+No closure found on Inforuptcy. (Manual check or custom integration needed)
+[2025-11-13] Daily CTN Holdings Case Check ó 2025-11-13
+
+VeritaGlobal:
+Error checking VeritaGlobal: HTTPSConnectionPool(host='www.veritaglobal.net', port=443): Max retries exceeded with url: /ctnholdings/docket (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)')))
+
+Inforuptcy:
+No closure found on Inforuptcy. (Manual check or custom integration needed)
+[2025-11-13] Daily CTN Holdings Case Check ó 2025-11-13
+
+VeritaGlobal:
+Error checking VeritaGlobal: HTTPSConnectionPool(host='www.veritaglobal.net', port=443): Max retries exceeded with url: /ctnholdings/docket (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)')))
+
+Inforuptcy:
+No closure found on Inforuptcy. (Manual check or custom integration needed)
+[2025-11-13] Daily CTN Holdings Case Check ó 2025-11-13
+
+VeritaGlobal:
+Error checking VeritaGlobal: HTTPSConnectionPool(host='www.veritaglobal.net', port=443): Max retries exceeded with url: /ctnholdings/docket (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)')))
+
+Inforuptcy:
+No closure found on Inforuptcy. (Manual check or custom integration needed)
+[2025-11-13] Daily CTN Holdings Case Check ó 2025-11-13
+
+VeritaGlobal:
+Error checking VeritaGlobal: HTTPSConnectionPool(host='www.veritaglobal.net', port=443): Max retries exceeded with url: /ctnholdings/docket (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)')))
+
+Inforuptcy:
+No closure found on Inforuptcy. (Manual check or custom integration needed)
+[2025-11-13] Daily CTN Holdings Case Check ó 2025-11-13
+
+VeritaGlobal:
+Error checking VeritaGlobal: HTTPSConnectionPool(host='www.veritaglobal.net', port=443): Max retries exceeded with url: /ctnholdings/docket (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)')))
+
+Inforuptcy:
+No closure found on Inforuptcy. (Manual check or custom integration needed)
+[2025-11-13] Daily CTN Holdings Case Check ó 2025-11-13
+
+VeritaGlobal:
+Error checking VeritaGlobal: HTTPSConnectionPool(host='www.veritaglobal.net', port=443): Max retries exceeded with url: /ctnholdings/docket (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)')))
+
+Inforuptcy:
+No closure found on Inforuptcy. (Manual check or custom integration needed)
+[2025-11-13] Daily CTN Holdings Case Check - 2025-11-13
+
+VeritaGlobal:
+‚úÖ No closure indicators found on VeritaGlobal (without SSL verification). Checked 52 elements.
+
+Inforuptcy:
+No closure found on Inforuptcy. (Manual check or custom integration needed)
+[2025-11-13] Daily CTN Holdings Case Check - 2025-11-13
+
+VeritaGlobal:
+‚úÖ No closure indicators found on VeritaGlobal (without SSL verification). Checked 52 elements.
+
+Inforuptcy:
+No closure found on Inforuptcy. (Manual check or custom integration needed)
+[2025-11-13] Daily CTN Holdings Case Check - 2025-11-13
+
+VeritaGlobal:
+‚úÖ No closure indicators found on VeritaGlobal (without SSL verification). Checked 52 elements.
+
+Inforuptcy:
+No closure found on Inforuptcy. (Manual check or custom integration needed)
+[2025-11-13] VeritaGlobal: ‚úÖ No closure indicators found on VeritaGlobal (without SSL verification). Checked 52 elements.
+Inforuptcy: No closure found on Inforuptcy. (Manual check or custom integration needed)
+[2025-11-13] VeritaGlobal: ‚ùå Unable to check VeritaGlobal - all connection methods failed
+Inforuptcy: No closure found on Inforuptcy. (Manual check or custom integration needed)
+[2025-11-13] VeritaGlobal: ‚úÖ No closure indicators found on VeritaGlobal (without SSL verification). Checked 0 elements.
+Inforuptcy: No closure found on Inforuptcy. (Manual check or custom integration needed)
+[2025-11-14] VeritaGlobal: ‚úÖ No closure indicators found on VeritaGlobal (without SSL verification). Checked 0 elements.
+Inforuptcy: No closure found on Inforuptcy. (Manual check or custom integration needed)
+[2025-11-14] VeritaGlobal: No closure indicators found on VeritaGlobal (without SSL verification). Checked 0 elements.
+Inforuptcy: No closure found on Inforuptcy. (Manual check or custom integration needed)
+[2025-11-14] VeritaGlobal: No closure indicators found on VeritaGlobal (without SSL verification). Checked 0 elements.
+Inforuptcy: No closure found on Inforuptcy. (Manual check or custom integration needed)

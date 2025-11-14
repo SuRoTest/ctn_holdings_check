@@ -1,0 +1,4 @@
+@echo off
+cd /d "C:\Users\William Lee\Desktop\Coding\ctn_holdings_check"
+set "PYTHONUNBUFFERED=1"
+call %LOCALAPPDATA%\Programs\Python\Python311\python.exe monitor_ctn.py
