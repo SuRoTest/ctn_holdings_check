@@ -1,0 +1,45 @@
+# -------------------------
+# OS junk
+# -------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------
+# Python cache / build
+# -------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# -------------------------
+# Virtual environments
+# -------------------------
+venv/
+.venv/
+.env/        # virtualenv directory, if you ever name it `.env`
+
+# -------------------------
+# Environment / secrets
+# -------------------------
+.env         # your dotenv file with EMAIL_* and SMTP_* vars
+*.env
+*.secret
+*.key
+
+# -------------------------
+# Logs / output
+# -------------------------
+ctn_monitor_log.txt
+*.log
+
+# -------------------------
+# Editors / IDEs
+# -------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
